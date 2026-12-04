@@ -13,7 +13,8 @@
 
 ## Registro Visual del Prototipo
 
-![foto-prototipo](TARS_IMG.jpg)
+<img width="720" height="1280" alt="TARS IMG" src="https://github.com/user-attachments/assets/ea1d26d3-a446-4b43-bb65-5f941092fdc3" />
+
 
 *Figura 1: Prototipo del Balancín TARS*
 
