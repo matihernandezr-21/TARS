@@ -33,5 +33,5 @@ Este repositorio contiene la documentación técnica completa, archivos de fabri
 
 ## Descripción del Proyecto
 
-Este proyecto consiste en el diseño, modelado, manufactura y programación de un **robot móvil de dos ruedas paralelas basado en el principio del péndulo invertido**. El robot debe poseer su centro de masa por encima del eje de tracción, por lo que se requiere el uso de un control PID para mantener un ángulo en torno al equilibrio inestable presente en la posición vertical. [Agregar aquí la temática o particularidad del proyecto.]
+Este proyecto consiste en el diseño, modelado, manufactura y programación de un **robot móvil de dos ruedas paralelas basado en el principio del péndulo invertido**. El robot debe poseer su centro de masa por encima del eje de tracción, por lo que se requiere el uso de un control PID para mantener un ángulo en torno al equilibrio inestable presente en la posición vertical. El proyecto se basa en la película "Interstellar" del director Cristopher Nolan, el diseño se centra en el robot T.A.R.S mediante una figura de acción a escala apernada firmemente en la parte superior de la carcasa. Para darle mas personalidad, los brazos pueden rotar libremente para simular las distintas posiciones que tiene este robot en la película (modo reposo, caminata, etc).
 
