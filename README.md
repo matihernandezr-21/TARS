@@ -15,7 +15,7 @@
 
 ![foto-prototipo](ruta/de/la/imagen.png)
 
-*Figura 1: [Descripción de la figura: robot balancín ...].*
+*Figura 1: Prototipo del Balancín TARS*
 
 ---
 
