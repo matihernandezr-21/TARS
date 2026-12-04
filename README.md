@@ -13,7 +13,7 @@
 
 ## Registro Visual del Prototipo
 
-![foto-prototipo](ruta/de/la/imagen.png)
+![foto-prototipo](TARSIMG.png)
 
 *Figura 1: Prototipo del Balancín TARS*
 
