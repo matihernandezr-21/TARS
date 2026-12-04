@@ -10,7 +10,7 @@
 | **Portabaterías doble** | 1 | Parte inferior de base | Suministro eléctrico |
 
 
-## Listado de Componentes y Materiales
+## Listado de Piezas y Materiales
 | Pieza | Material | Ventaja |
 | :--- | :---: | :--- |
 | **Base y Tapa (caja de componentes)** | PLA Negro | Facilidad para fabricar geometrías más complejas |
