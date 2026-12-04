@@ -6,7 +6,17 @@
 * Ignacio Valladares Rodriguez
 * Francisco Pérez E.
 
-  
+## Profesor
+* Harold Valenzuela Coloma
+
+## Auxiliar
+* Emilia Gutiérrez N.
+
+## Ayudantes
+* Fernanda Echeverría Rojas
+* Joaquín Zúñiga González
+
+## Detalles
 * **Institución:** Universidad de Chile
 * **Facultad:** Facultad de Ciencias Físicas y Matemáticas (FCFM)
 * **Departamento:** Departamento de Ingeniería Mecánica (DIMEC)
