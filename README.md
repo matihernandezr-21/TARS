@@ -5,6 +5,8 @@
 * Cristobal Aguirre Flores
 * Ignacio Valladares Rodriguez
 * Francisco Pérez E.
+
+  
 * **Institución:** Universidad de Chile
 * **Facultad:** Facultad de Ciencias Físicas y Matemáticas (FCFM)
 * **Departamento:** Departamento de Ingeniería Mecánica (DIMEC)
