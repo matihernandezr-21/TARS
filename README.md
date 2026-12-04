@@ -1,4 +1,4 @@
-# Robot Balancín TARS: Control de Péndulo Invertido temática de Interstellar.
+# Robot Balancín TARS: Control de Péndulo Invertido con temática de Interstellar.
 ## Integrantes
 
 * Matías Hernández Reveco
