@@ -1,1 +1,10 @@
+## Listado de Componentes eléctricos
 
+| Componente | Cant. | Ubicación | Rol en el Sistema electrónico de TARS |
+| :--- | :---: | :--- | :--- |
+| **Sensor IMU MPU-9250** | 1 | Puente central sobre eje | Acelerómetro y giroscopio |
+| **Arduino UNO R3** | 1 | Torre superior con pilares | Procesamiento y envío de señales |
+| **Driver Puente H L298N** | 1 | Bandeja para Driver | Etapa de potencia bidireccional |
+| **Motores DC Reductora 1:48** | 2 | Paredes laterales en acrílico | Torque directo sobre eje de ruedas |
+| **Interruptor** | 1 | Pared frontal | Corte energético |
+| **Portabaterías doble** | 1 | Parte inferior de base | Suministro eléctrico |
