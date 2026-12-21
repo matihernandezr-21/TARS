@@ -39,7 +39,7 @@ Este repositorio contiene la documentación técnica completa, archivos de fabri
 1. [Descripción del Proyecto](#descripción-del-proyecto)
 2. [CAD (Diseño)](CAD)
 3. [BOM (Componentes y Materiales)](BOM.md)
-4. [Código (Calibración y Control PID)](Código.ino)
+4. [Código (Calibración y Control PID)](codigofinal_tars.txt)
 5. [Contenido Audiovisual (Fotos y videos)](Contenido%20Audiovisual)
 
 ---
